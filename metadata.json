@@ -1,0 +1,6 @@
+{
+  "name": "Sanctum of the Cinder Wyrm",
+  "description": "An explorable 1:1 photorealistic 3D Dragon Lair Complex built with WebGL2, PBR materials, custom GLSL magma shaders, and volumetric lighting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
